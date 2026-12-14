@@ -9,9 +9,7 @@ const app = express();
 const PORT = process.env.PORT || 3000;
 
 const allowedOrigins = [
-  'http://127.0.0.1:5000',
-  'https://mupo.42web.io',
-  'https://hertyy.gt.tc',
+  'https://cilot.netlify.app',
   'https://mybe11.netlify.app',
    // add all your trusted frontends here
 ];
